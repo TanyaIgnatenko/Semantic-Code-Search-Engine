@@ -1,0 +1,9 @@
+BASE_MODEL_NAME = "BAAI/bge-base-en-v1.5"
+FINE_TUNED_MODEL_PATH = "artifacts/fine-tuned-model"
+
+TRAIN_EPOCHS = 3
+TRAIN_BATCH_SIZE = 64
+TRAIN_LEARNING_RATE = 2e-5
+TRAIN_SEED = 32
+
+TOP_K = 10
